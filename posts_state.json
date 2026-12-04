@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-03",
-  "next_index": 60,
+  "last_run_date": "2026-12-04",
+  "next_index": 63,
   "published_articles": [
     {
       "index": 0,
@@ -361,6 +361,24 @@
       "slug": "review-burpee-2-cu-ft-deep-forest-hardwood-bark-mulch-60",
       "date": "2026-12-03",
       "title": "Burpee 2 Cu. Ft. Deep Forest Hardwood & Bark Mulch Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 60,
+      "slug": "review-foxfarm-8x2x15-ft-24-cu-ft-deep-metal-raised-garden-bed-61",
+      "date": "2026-12-04",
+      "title": "FoxFarm 8x2x1.5 ft (24 Cu. Ft.) Deep Metal Raised Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 61,
+      "slug": "review-miracle-gro-8x2x15-ft-24-cu-ft-deep-metal-raised-garden-bed-62",
+      "date": "2026-12-04",
+      "title": "Miracle-Gro 8x2x1.5 ft (24 Cu. Ft.) Deep Metal Raised Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 62,
+      "slug": "review-coast-of-maine-8x2x15-ft-24-cu-ft-deep-metal-raised-garden-bed-63",
+      "date": "2026-12-04",
+      "title": "Coast of Maine 8x2x1.5 ft (24 Cu. Ft.) Deep Metal Raised Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
     }
   ]
 }
