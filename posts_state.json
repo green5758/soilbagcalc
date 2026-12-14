@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-13",
-  "next_index": 90,
+  "last_run_date": "2026-12-14",
+  "next_index": 93,
   "published_articles": [
     {
       "index": 0,
@@ -541,6 +541,24 @@
       "slug": "review-burpee-6x3x1-ft-18-cu-ft-oval-galvanized-raised-bed-90",
       "date": "2026-12-13",
       "title": "Burpee 6x3x1 ft (18 Cu. Ft.) Oval Galvanized Raised Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 90,
+      "slug": "review-foxfarm-4x4x1-ft-16-cu-ft-square-kitchen-garden-bed-91",
+      "date": "2026-12-14",
+      "title": "FoxFarm 4x4x1 ft (16 Cu. Ft.) Square Kitchen Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 91,
+      "slug": "review-miracle-gro-4x4x1-ft-16-cu-ft-square-kitchen-garden-bed-92",
+      "date": "2026-12-14",
+      "title": "Miracle-Gro 4x4x1 ft (16 Cu. Ft.) Square Kitchen Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 92,
+      "slug": "review-coast-of-maine-4x4x1-ft-16-cu-ft-square-kitchen-garden-bed-93",
+      "date": "2026-12-14",
+      "title": "Coast of Maine 4x4x1 ft (16 Cu. Ft.) Square Kitchen Garden Bed Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
     }
   ]
 }
