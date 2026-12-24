@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2026-12-23",
-  "next_index": 120,
+  "last_run_date": "2026-12-24",
+  "next_index": 123,
   "published_articles": [
     {
       "index": 0,
@@ -721,6 +721,24 @@
       "slug": "review-burpee-5-pack-10-gallon-heavy-duty-breathable-grow-bags-120",
       "date": "2026-12-23",
       "title": "Burpee 5-Pack 10-Gallon Heavy-Duty Breathable Grow Bags Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 120,
+      "slug": "review-foxfarm-5-pack-7-gallon-tomato-pepper-potato-grow-pots-121",
+      "date": "2026-12-24",
+      "title": "FoxFarm 5-Pack 7-Gallon Tomato, Pepper & Potato Grow Pots Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 121,
+      "slug": "review-miracle-gro-5-pack-7-gallon-tomato-pepper-potato-grow-pots-122",
+      "date": "2026-12-24",
+      "title": "Miracle-Gro 5-Pack 7-Gallon Tomato, Pepper & Potato Grow Pots Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 122,
+      "slug": "review-coast-of-maine-5-pack-7-gallon-tomato-pepper-potato-grow-pots-123",
+      "date": "2026-12-24",
+      "title": "Coast of Maine 5-Pack 7-Gallon Tomato, Pepper & Potato Grow Pots Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
     }
   ]
 }
